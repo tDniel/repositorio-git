@@ -1,2 +1,6 @@
 "VersÆo inicial" 
+<<<<<<< HEAD
 "Linha da feature A" 
+=======
+"Linha da feature B" 
+>>>>>>> feature-b
